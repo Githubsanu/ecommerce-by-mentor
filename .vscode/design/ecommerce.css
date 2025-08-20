@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+
+/* (* yaaa html) means all elements in html whole body/skeleton its gives us uniform-design in our project */
+
+/* 
+width:200px;
+padding:20px
+broder: 5px solid;
+
+full-width: 200+40+10=250px so we need box-sizing for this problem to solve as we want accurate box size-200px
+
+*/
+
+
+
+
+
+ .box1 {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid;
+    background-color: rgb(108, 12, 187);
+    
+ }
+
+ .box2 {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid;
+    background-color: rgb(17, 7, 107);
+ }
+
+ .big {
+    font-family: Inter;
+    font-weight: 500;
+    
+ }
